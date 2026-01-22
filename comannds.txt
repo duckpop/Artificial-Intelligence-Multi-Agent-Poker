@@ -1,0 +1,5 @@
+run the main program simulation:
+python evaluate_tournament.py --models "rule_models/low_final.pkl,rule_models/medium_final.pkl,rule_models/high_final.pkl,rule_models/random_final.pkl" --num_players 4 --games 10 --hands_per_game 10
+
+train the models:
+ python train_rule_models.py --num_players 4 --roles low,medium,high,random --episodes 2000 --save_dir rule_models
